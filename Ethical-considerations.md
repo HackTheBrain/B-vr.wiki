@@ -1,4 +1,4 @@
-Just like any technology, EEG, if used responsibly, brings more benefits than burdens. Our project is 1.) useful because it allows one to observe and modify their momentary state, 2.) instructive because it demonstrates what the possibilities and limitations of EEG are at the moment, 3.) fun and pretty because... just look at it. 
+Just like any technology, EEG, if used responsibly, brings more benefits than drawbacks. Our project is 1.) useful because it allows one to observe and modify their momentary state, 2.) instructive because it demonstrates what the possibilities and limitations of EEG are at the moment, 3.) fun and pretty because... just look at it. 
 
 The fact that the device we used is anything but perfect is, paradoxically, what makes it harmless. Fears of unethical mind-reading are unfounded because we simply aren't anywhere close to being able to do that. 
 

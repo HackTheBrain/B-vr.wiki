@@ -72,3 +72,7 @@ Because we just wanted to try connect all these elements (Unity, Epoc headset, m
 
 ## Ethical considerations
 *please share the insights about ethical matters surrounding your work. Some "ethical cards" have been distributed to support the discussion about this subject.*
+ 
+Privacy - Our pipeline uses the EEG data in a way that poses no immediate threat to the user's personal data. The data is abstracted and visualized in experiential terms, thus no raw data can be collected and used.
+
+Consent - Users should be notified that this tool is not a clinically accurate system and should not be used for diagnosis of any kind.  It is a designed experience affected by brain activity.  The user should agree to allow the program to use their brain data to augment the experience.

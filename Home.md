@@ -1,9 +1,9 @@
-This is the project B-vr[biːvə(r)] - a short for Brain VR. Project B-vr is an abstract audiovisual art form with a goal to create a cerebral virtual reality visual music instrument. And a lots of pyramids.
+This is the project B-vr[biːvə(r)] - a short for Brain VR. Project B-vr is an abstract audiovisual art form with a goal to create a cerebral virtual reality visual music instrument. And lots of pyramids.
 
 # Overview
-B-vr is a visual scene portable to VR which is driven by the eeg signal provided by the EMOTIVE eeg. We use its gyroscope to drive the view on flat screens projections. 
+B-vr is a visual scene portable to VR which is driven by the EEG signal provided by the EMOTIVE EEG. We use its gyroscope to drive the view on flat screens projections. 
 
-The scenes visuals and sounds are matched to alfa, beta and theta power as well as trained parameters from the OpenViBE . Result is an abstract audiovisual experience which you can shape to your liking with your mind only!
+The scenes visuals and sounds are matched to alfa, beta, and theta power as well as trained parameters from the OpenViBE . Result is an abstract audiovisual experience which you can shape to your liking with your mind only!
 
 # What you need to get it to work
 Working version of Unity, OpenVibe installed and working. In case of using the emotive eeg, you need to have the Emotive research SDK to be able to sniff raw EEG from the headset. Project B-vr should theoretically work with other devices, but this was untested. In case you are not using the Emotive, you need to setup your own version of channel selection and acquisition server in the OpenVibe, but the Unity part is headset independent. 
@@ -37,11 +37,12 @@ The OSC c# listener can be found here
 Open Vibe setups are here:
 
 # Why?
+B-vr at its most basic is a visualization of the user's focus/relaxation, theta wave activity, and cognitive control.  This instrument is a rewarding aesthetic experience that promotes mindfulness and cognitive exploration.  With training and practice, the user will become more adept at controlling the experience as well as controlling different mental functions.
 
 # EEG issues
 The emotive device, despite looking cool, is not easy to use. The provided SDKs have tendencies to malfunction, electrodes not picking up signals and debugging in such short time and without acces to the proprietary firmware is challenging. We were lucky to obtain one of the devices that actually worked and was sending data to the receiver, but the community sdks for c# or unity proved to be unstable.
 
-THe open Vibe connection Was working quite well, although it was no easy to get the training part working.
+The open Vibe connection Was working quite well, although it was no easy to get the training part working.
 
 # Emotive issues
 There were some large issues in getting emotive to work. First we realsied that the wifi antenna that was close to the emotive receiver was ruining the signal. So if you have trouble with reception, try to move the receiver further away from potential strong radio sources.

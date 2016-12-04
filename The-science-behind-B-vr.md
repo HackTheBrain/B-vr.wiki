@@ -1,18 +1,7 @@
-# Contribution
+Our project demonstrates what is and is not achievable with EEG, and with a consumer EEG headset more specifically. It makes EEG data more accessible and easy to understand for anyone, by presenting them in an attractive audio-visual form.
 
+Although consumer EEG headset devices such as EMOTIV Epoc present a huge step forward by allowing those who would not normally have access to an EEG device to get a taste of working with EEG, they remain imperfect. Frankly, it is not easy to use. The provided SDKs have tendencies to malfunction, the electrodes do not always pick up signals, and debugging in such a short time, and without access to the proprietary firmware, is challenging to say the leat. We were lucky to obtain one of the devices that actually worked rather well, and was sending data to the receiver, but the community SDKs for C# or Unity proved to be unstable. The open Vibe connection Was working quite well, although it was no easy to get the training part working.
 
+We had considerable issues with getting EMOTIV Epoc to work. First, we realised that the wifi antenna that was close to the receiver was ruining the signal. So if you have trouble with reception, try to move the receiver further away from potential strong radio sources.
 
-# Limitations
-
-## EEG issues
-
-The emotive device, despite looking cool, is not easy to use. The provided SDKs have tendencies to malfunction, electrodes not picking up signals and debugging in such short time and without acces to the proprietary firmware is challenging. We were lucky to obtain one of the devices that actually worked and was sending data to the receiver, but the community sdks for c# or unity proved to be unstable.
-
-THe open Vibe connection Was working quite well, although it was no easy to get the training part working.
-
-## Emotive issues
-
-There were some large issues in getting emotive to work. First we realsied that the wifi antenna that was close to the emotive receiver was ruining the signal. So if you have trouble with reception, try to move the receiver further away from potential strong radio sources.
-
-Secondly, ....
-
+Initially hoping to 'visualise emotions', we were gradually forced to lower our expectations as we learned what kind of information we can and cannot get with the setup and time we had, but learned a lot about the possibilities and limitations of the methods in the process. We are hoping that anyone playing around with the resulting project will not only get a new, fun experience out of it, but will also gain some of the understanding of EEG we gained by making it.
